@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+nltk
+datasets
+ipywidgets
+matplotlib
+seaborn
+wordcloud
+torch
+transformers
+tensorflow
+keras-tuner
